@@ -1,0 +1,9 @@
+Project: StockFLow 
+Purpose: StockFlow is a full-stack inventory and sales management web application for tracking products, stock levels, customers, and invoices with automatic stock updates.
+It also monitors expenses, revenue, and net profit through real-time dashboard metrics and financial analytics charts backed by MongoDB.
+
+
+
+M. Ahmad Raza --------------- FA24-BCS-008
+M. Ahmad Jabbar ------------- FA24-BCS-007
+M. Asad Abid ---------------- FA24-BCS-031
